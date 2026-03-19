@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Calculo_areas/1.0.0": {
+        "runtime": {
+          "Calculo_areas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Calculo_areas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
